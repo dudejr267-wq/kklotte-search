@@ -1,5 +1,29 @@
 [
   {
+    "school_name": "도일초등학교",
+    "school_type": "초등학교",
+    "location": "경기도 시흥시 군자로465번길 7",
+    "homepage": "https://doil-e.goesh.kr",
+    "food_photo_url": "https://doil-e.goesh.kr/doil-e/ad/fm/foodmenu/selectFoodMenuView.do?mi=8382",
+    "rank": 1,
+    "entries": [
+      {
+        "date": "2026-11-23",
+        "menus": [
+          "현미찰보리밥(신)",
+          "맵지않은 마라탕(신)",
+          "모듬딤섬(부처창펀,새우허가우)",
+          "북경식 꿔바로우탕수육(서-초)",
+          "배추김치(도)",
+          "파인애플(도)"
+        ],
+        "photos": [
+          "https://doil-e.goesh.kr/upload/common/fm/images/doil-e/img_a7d9c24d-21a0-4a1d-bb4e-c428727146a2b3039769f9ef37e92ee7.jpg"
+        ]
+      }
+    ]
+  },
+  {
     "school_name": "청평중학교",
     "school_type": "중학교",
     "location": "경기도 가평군 청평면 골안길 7",
