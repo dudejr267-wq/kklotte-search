@@ -1,5 +1,46 @@
 [
   {
+    "school_name": "부발초등학교",
+    "school_type": "초등학교",
+    "location": "경기도 이천시 부발읍 무촌로 155",
+    "homepage": "https://bubal.goeic.kr",
+    "food_photo_url": "https://bubal.goeic.kr/bubal/ad/fm/foodmenu/selectFoodMenuView.do?mi=4011",
+    "rank": 1,
+    "entries": [
+      {
+        "date": "2026-12-08",
+        "menus": [
+          "발아현미밥",
+          "한방닭곰탕",
+          "친환경참나물무침",
+          "국물떡볶이",
+          "깍두기(자율)",
+          "우유",
+          "사과"
+        ],
+        "photos": [
+          "https://bubal.goeic.kr/upload/common/fm/images/bubal/img_e7767e06-66f9-4749-871c-e15e754fe91f335140c1b17addcb7401.jpg"
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "menus": [
+          "12곡밥",
+          "바싹간장불고기(초)",
+          "한우우거지된장국",
+          "명엽채실파볶음",
+          "누룽지롤",
+          "보쌈김치(초)",
+          "우유",
+          "상추쌈/쌈장(자율)"
+        ],
+        "photos": [
+          "https://bubal.goeic.kr/upload/common/fm/images/bubal/img_760655ee-9c80-45c5-a1e2-16c32f8b3ccc67cbf70dc22ed5cdfcec.jpg"
+        ]
+      }
+    ]
+  },
+  {
     "school_name": "도일초등학교",
     "school_type": "초등학교",
     "location": "경기도 시흥시 군자로465번길 7",
@@ -137,6 +178,31 @@
         ],
         "photos": [
           "https://gagok-e.goegn.kr/upload/common/fm/images/gagok-e/img_385c35c3-598e-449b-8566-7bb4b2e15e611789350819510.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "school_name": "호평고등학교",
+    "school_type": "고등학교",
+    "location": "경기도 남양주시 호평로 109",
+    "homepage": "http://hopyeong-h.goegn.kr",
+    "food_photo_url": "http://hopyeong-h.goegn.kr/hopyeong-h/ad/fm/foodmenu/selectFoodMenuView.do?mi=2629",
+    "rank": 2,
+    "entries": [
+      {
+        "date": "2026-12-07",
+        "menus": [
+          "찰보리밥",
+          "짬뽕순두부찌개",
+          "돈사태단호박찜",
+          "숙주미나리무침(자율)",
+          "타코야끼(3개)",
+          "배추김치",
+          "자두주스(190ml)"
+        ],
+        "photos": [
+          "http://hopyeong-h.goegn.kr/upload/common/fm/images/hopyeong-h/img_10a69410-eaa3-4c72-891b-7fe2cf7426321796106670701.jpg"
         ]
       }
     ]
